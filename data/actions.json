@@ -1,0 +1,3001 @@
+{
+  "events": [{
+    "sourceScreenId": "0",
+    "destinationScreenId": "1",
+    "startTimeSeconds": 3.902672,
+    "endTimeSeconds": 5.861672,
+    "executionResult": "SUCCESS",
+    "launch": {
+    }
+  }, {
+    "sequence": 1,
+    "sourceScreenId": "1",
+    "destinationScreenId": "1",
+    "startTimeSeconds": 6.019672,
+    "endTimeSeconds": 12.106672,
+    "executionResult": "SUCCESS",
+    "isRoboscriptActive": true,
+    "wait": {
+      "durationSeconds": 3.0
+    }
+  }, {
+    "sequence": 2,
+    "sourceScreenId": "1",
+    "destinationScreenId": "1",
+    "startTimeSeconds": 12.266672,
+    "endTimeSeconds": 16.219672,
+    "executionResult": "SUCCESS",
+    "isRoboscriptActive": true,
+    "target": {
+      "type": "SWIPE",
+      "childSequence": "0",
+      "targetDetails": {
+        "className": "android.widget.FrameLayout",
+        "androidClassName": "android.widget.FrameLayout"
+      }
+    }
+  }, {
+    "sequence": 3,
+    "sourceScreenId": "1",
+    "destinationScreenId": "1",
+    "startTimeSeconds": 16.365672,
+    "endTimeSeconds": 17.426672,
+    "executionResult": "SUCCESS",
+    "isRoboscriptActive": true,
+    "wait": {
+      "durationSeconds": 1.0
+    }
+  }, {
+    "sequence": 4,
+    "sourceScreenId": "1",
+    "destinationScreenId": "1",
+    "startTimeSeconds": 17.572672,
+    "endTimeSeconds": 21.472672,
+    "executionResult": "SUCCESS",
+    "isRoboscriptActive": true,
+    "target": {
+      "type": "SWIPE",
+      "childSequence": "0",
+      "targetDetails": {
+        "className": "android.widget.FrameLayout",
+        "androidClassName": "android.widget.FrameLayout"
+      }
+    }
+  }, {
+    "sequence": 5,
+    "sourceScreenId": "1",
+    "destinationScreenId": "1",
+    "startTimeSeconds": 21.616672,
+    "endTimeSeconds": 22.695672,
+    "executionResult": "SUCCESS",
+    "isRoboscriptActive": true,
+    "wait": {
+      "durationSeconds": 1.0
+    }
+  }, {
+    "sequence": 6,
+    "sourceScreenId": "1",
+    "destinationScreenId": "2",
+    "startTimeSeconds": 22.848672,
+    "endTimeSeconds": 26.836672,
+    "executionResult": "SUCCESS",
+    "isRoboscriptActive": true,
+    "target": {
+      "type": "SWIPE",
+      "childSequence": "0",
+      "targetDetails": {
+        "className": "android.widget.FrameLayout",
+        "androidClassName": "android.widget.FrameLayout"
+      }
+    }
+  }, {
+    "sequence": 7,
+    "sourceScreenId": "2",
+    "destinationScreenId": "2",
+    "startTimeSeconds": 26.998672,
+    "endTimeSeconds": 28.111672,
+    "executionResult": "SUCCESS",
+    "isRoboscriptActive": true,
+    "wait": {
+      "durationSeconds": 1.0
+    }
+  }, {
+    "sequence": 8,
+    "sourceScreenId": "2",
+    "destinationScreenId": "2",
+    "startTimeSeconds": 28.274672,
+    "endTimeSeconds": 32.155672,
+    "executionResult": "SUCCESS",
+    "isRoboscriptActive": true,
+    "target": {
+      "type": "SWIPE",
+      "childSequence": "0",
+      "targetDetails": {
+        "className": "android.widget.FrameLayout",
+        "androidClassName": "android.widget.FrameLayout"
+      }
+    }
+  }, {
+    "startTimeSeconds": 32.155672,
+    "endTimeSeconds": 32.155672,
+    "roboscriptFinished": {
+      "reason": "END_OF_SCRIPT"
+    }
+  }, {
+    "sequence": 9,
+    "sourceScreenId": "2",
+    "destinationScreenId": "2",
+    "startTimeSeconds": 32.302672,
+    "endTimeSeconds": 34.331672,
+    "executionResult": "SUCCESS",
+    "isRoboscriptActive": true,
+    "wait": {
+      "durationSeconds": 2.0
+    }
+  }, {
+    "sequence": 10,
+    "sourceScreenId": "2",
+    "destinationScreenId": "3",
+    "startTimeSeconds": 34.468672,
+    "endTimeSeconds": 39.833672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.1",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 11,
+    "sourceScreenId": "3",
+    "destinationScreenId": "4",
+    "startTimeSeconds": 40.011672,
+    "endTimeSeconds": 41.754672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.2.0.5.3",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 12,
+    "sourceScreenId": "4",
+    "destinationScreenId": "5",
+    "startTimeSeconds": 42.134672,
+    "endTimeSeconds": 44.249672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.3.0.1.0.4.0",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 13,
+    "sourceScreenId": "5",
+    "destinationScreenId": "6",
+    "startTimeSeconds": 45.626672,
+    "endTimeSeconds": 47.451672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.1.1.3.1",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 14,
+    "sourceScreenId": "6",
+    "destinationScreenId": "6",
+    "startTimeSeconds": 47.824672,
+    "endTimeSeconds": 49.598672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.2.1.2.1",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 15,
+    "sourceScreenId": "6",
+    "destinationScreenId": "6",
+    "startTimeSeconds": 49.952672,
+    "endTimeSeconds": 51.675672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.2.1.3.0",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 16,
+    "sourceScreenId": "6",
+    "destinationScreenId": "7",
+    "startTimeSeconds": 52.046672,
+    "endTimeSeconds": 53.818672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.2.1.2.0",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 17,
+    "sourceScreenId": "7",
+    "destinationScreenId": "6",
+    "startTimeSeconds": 54.423672,
+    "endTimeSeconds": 56.212672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.1.1.3.3",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 18,
+    "sourceScreenId": "6",
+    "destinationScreenId": "6",
+    "startTimeSeconds": 56.557672,
+    "endTimeSeconds": 58.681672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.2.1.0.6",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 19,
+    "sourceScreenId": "6",
+    "destinationScreenId": "4",
+    "startTimeSeconds": 59.070672,
+    "endTimeSeconds": 60.830672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.1.0",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 20,
+    "sourceScreenId": "4",
+    "destinationScreenId": "8",
+    "startTimeSeconds": 61.400672,
+    "endTimeSeconds": 63.380672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.3.0.1.0.10",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 21,
+    "sourceScreenId": "8",
+    "destinationScreenId": "9",
+    "startTimeSeconds": 64.133672,
+    "endTimeSeconds": 65.374672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.18",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 22,
+    "sourceScreenId": "9",
+    "destinationScreenId": "10",
+    "startTimeSeconds": 66.579672,
+    "endTimeSeconds": 68.286672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.2.0.0.0.0.1.2",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 23,
+    "sourceScreenId": "10",
+    "destinationScreenId": "10",
+    "startTimeSeconds": 68.671672,
+    "endTimeSeconds": 70.446672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.7",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 24,
+    "sourceScreenId": "10",
+    "destinationScreenId": "11",
+    "startTimeSeconds": 70.850672,
+    "endTimeSeconds": 72.661672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.2.2",
+      "targetDetails": {
+        "className": "android.widget.ImageView",
+        "androidClassName": "android.widget.ImageView",
+        "contentDescription": "弹幕开关"
+      }
+    }
+  }, {
+    "sequence": 25,
+    "sourceScreenId": "11",
+    "destinationScreenId": "12",
+    "startTimeSeconds": 80.284672,
+    "endTimeSeconds": 85.218672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.11.2",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 26,
+    "sourceScreenId": "12",
+    "destinationScreenId": "13",
+    "startTimeSeconds": 92.232672,
+    "endTimeSeconds": 95.831672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.0.0.1",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 27,
+    "sourceScreenId": "13",
+    "destinationScreenId": "14",
+    "startTimeSeconds": 104.411672,
+    "endTimeSeconds": 108.227672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.2",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 28,
+    "sourceScreenId": "14",
+    "destinationScreenId": "15",
+    "startTimeSeconds": 115.189672,
+    "endTimeSeconds": 120.363672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "SWIPE",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0",
+      "targetDetails": {
+        "className": "android.widget.ScrollView",
+        "androidClassName": "android.widget.ScrollView"
+      }
+    }
+  }, {
+    "sequence": 29,
+    "sourceScreenId": "15",
+    "destinationScreenId": "14",
+    "startTimeSeconds": 126.901672,
+    "endTimeSeconds": 131.580672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "SWIPE",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0",
+      "targetDetails": {
+        "className": "android.widget.ScrollView",
+        "androidClassName": "android.widget.ScrollView"
+      }
+    }
+  }, {
+    "sequence": 30,
+    "sourceScreenId": "14",
+    "destinationScreenId": "16",
+    "startTimeSeconds": 137.128672,
+    "endTimeSeconds": 140.437672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.12.5",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 31,
+    "sourceScreenId": "16",
+    "destinationScreenId": "14",
+    "startTimeSeconds": 145.678672,
+    "endTimeSeconds": 149.243672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.9",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 32,
+    "sourceScreenId": "14",
+    "destinationScreenId": "16",
+    "startTimeSeconds": 154.899672,
+    "endTimeSeconds": 158.525672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.12.6",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 33,
+    "sourceScreenId": "16",
+    "destinationScreenId": "14",
+    "startTimeSeconds": 165.199672,
+    "endTimeSeconds": 168.983672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.0.0.0",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 34,
+    "sourceScreenId": "14",
+    "destinationScreenId": "14",
+    "startTimeSeconds": 174.646672,
+    "endTimeSeconds": 179.291672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.0.0.0",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 35,
+    "sourceScreenId": "14",
+    "destinationScreenId": "17",
+    "startTimeSeconds": 186.096672,
+    "endTimeSeconds": 189.302672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.0.0.1",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 36,
+    "sourceScreenId": "17",
+    "destinationScreenId": "14",
+    "startTimeSeconds": 194.797672,
+    "endTimeSeconds": 198.323672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.8",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 37,
+    "sourceScreenId": "14",
+    "destinationScreenId": "18",
+    "startTimeSeconds": 205.155672,
+    "endTimeSeconds": 208.466672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.1",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 38,
+    "sourceScreenId": "18",
+    "destinationScreenId": "19",
+    "startTimeSeconds": 211.437672,
+    "endTimeSeconds": 213.594672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.2.0",
+      "targetDetails": {
+        "className": "android.widget.TextView",
+        "androidClassName": "android.widget.TextView",
+        "textLabel": "点我发弹幕"
+      }
+    }
+  }, {
+    "sequence": 39,
+    "sourceScreenId": "19",
+    "destinationScreenId": "19",
+    "startTimeSeconds": 215.999672,
+    "endTimeSeconds": 222.545672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TYPE_TEXT",
+      "childSequence": "0.0.0.0.0.0.0.0.1",
+      "targetDetails": {
+        "className": "android.widget.EditText",
+        "androidClassName": "android.widget.EditText"
+      }
+    }
+  }, {
+    "sequence": 40,
+    "sourceScreenId": "19",
+    "destinationScreenId": "18",
+    "startTimeSeconds": 225.483672,
+    "endTimeSeconds": 228.446672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.2",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 41,
+    "sourceScreenId": "18",
+    "destinationScreenId": "20",
+    "startTimeSeconds": 230.697672,
+    "endTimeSeconds": 232.761672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.0",
+      "targetDetails": {
+        "className": "android.widget.TextView",
+        "androidClassName": "android.widget.TextView",
+        "textLabel": "详情"
+      }
+    }
+  }, {
+    "sequence": 42,
+    "sourceScreenId": "20",
+    "destinationScreenId": "18",
+    "startTimeSeconds": 235.336672,
+    "endTimeSeconds": 237.525672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.1",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 43,
+    "sourceScreenId": "18",
+    "destinationScreenId": "18",
+    "startTimeSeconds": 240.112672,
+    "endTimeSeconds": 242.115672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.0.1.2",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 44,
+    "sourceScreenId": "18",
+    "destinationScreenId": "21",
+    "startTimeSeconds": 244.887672,
+    "endTimeSeconds": 246.790672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.2.2",
+      "targetDetails": {
+        "className": "android.widget.ImageView",
+        "androidClassName": "android.widget.ImageView",
+        "contentDescription": "弹幕开关"
+      }
+    }
+  }, {
+    "sequence": 45,
+    "sourceScreenId": "21",
+    "destinationScreenId": "21",
+    "startTimeSeconds": 248.140672,
+    "endTimeSeconds": 249.977672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.0.1.2",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 46,
+    "sourceScreenId": "21",
+    "destinationScreenId": "21",
+    "startTimeSeconds": 251.078672,
+    "endTimeSeconds": 254.207672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.0.0.0",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 47,
+    "sourceScreenId": "21",
+    "destinationScreenId": "18",
+    "startTimeSeconds": 255.246672,
+    "endTimeSeconds": 257.177672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.2.2",
+      "targetDetails": {
+        "className": "android.widget.ImageView",
+        "androidClassName": "android.widget.ImageView",
+        "contentDescription": "弹幕开关"
+      }
+    }
+  }, {
+    "sequence": 48,
+    "sourceScreenId": "18",
+    "destinationScreenId": "18",
+    "startTimeSeconds": 259.335672,
+    "endTimeSeconds": 261.623672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.1",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 49,
+    "sourceScreenId": "18",
+    "destinationScreenId": "22",
+    "startTimeSeconds": 263.842672,
+    "endTimeSeconds": 265.989672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.0.0.1",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 50,
+    "sourceScreenId": "22",
+    "destinationScreenId": "18",
+    "startTimeSeconds": 269.706672,
+    "endTimeSeconds": 271.759672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.0.0.2.1.0.0",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 51,
+    "sourceScreenId": "18",
+    "destinationScreenId": "18",
+    "startTimeSeconds": 274.136672,
+    "endTimeSeconds": 278.086672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "SWIPE",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 52,
+    "sourceScreenId": "18",
+    "destinationScreenId": "23",
+    "startTimeSeconds": 280.597672,
+    "endTimeSeconds": 284.024672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TYPE_TEXT",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.1.0.0",
+      "targetDetails": {
+        "className": "android.widget.EditText",
+        "androidClassName": "android.widget.EditText"
+      }
+    }
+  }, {
+    "sequence": 53,
+    "sourceScreenId": "23",
+    "destinationScreenId": "23",
+    "startTimeSeconds": 284.395672,
+    "endTimeSeconds": 286.568672,
+    "executionResult": "SUCCESS",
+    "system": {
+      "type": "BACK"
+    }
+  }, {
+    "sequence": 54,
+    "sourceScreenId": "23",
+    "destinationScreenId": "23",
+    "startTimeSeconds": 286.899672,
+    "endTimeSeconds": 289.068672,
+    "executionResult": "SUCCESS",
+    "system": {
+      "type": "HOME"
+    }
+  }, {
+    "sequence": 55,
+    "sourceScreenId": "23",
+    "destinationScreenId": "24",
+    "startTimeSeconds": 289.433672,
+    "endTimeSeconds": 292.964672,
+    "executionResult": "SUCCESS",
+    "launch": {
+    }
+  }, {
+    "sequence": 56,
+    "sourceScreenId": "24",
+    "destinationScreenId": "25",
+    "startTimeSeconds": 295.287672,
+    "endTimeSeconds": 297.530672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.0",
+      "targetDetails": {
+        "className": "android.widget.TextView",
+        "androidClassName": "android.widget.TextView",
+        "textLabel": "详情"
+      }
+    }
+  }, {
+    "sequence": 57,
+    "sourceScreenId": "25",
+    "destinationScreenId": "25",
+    "startTimeSeconds": 303.052672,
+    "endTimeSeconds": 305.993672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.6",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 58,
+    "sourceScreenId": "25",
+    "destinationScreenId": "10",
+    "startTimeSeconds": 311.001672,
+    "endTimeSeconds": 314.004672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.17",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 59,
+    "sourceScreenId": "10",
+    "destinationScreenId": "26",
+    "startTimeSeconds": 315.063672,
+    "endTimeSeconds": 316.811672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.6",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 60,
+    "sourceScreenId": "26",
+    "destinationScreenId": "10",
+    "startTimeSeconds": 317.214672,
+    "endTimeSeconds": 318.995672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.11.2",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 61,
+    "sourceScreenId": "10",
+    "destinationScreenId": "19",
+    "startTimeSeconds": 319.429672,
+    "endTimeSeconds": 320.673672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.2.0",
+      "targetDetails": {
+        "className": "android.widget.TextView",
+        "androidClassName": "android.widget.TextView",
+        "textLabel": "点我发弹幕"
+      }
+    }
+  }, {
+    "sequence": 62,
+    "sourceScreenId": "19",
+    "destinationScreenId": "27",
+    "startTimeSeconds": 321.658672,
+    "endTimeSeconds": 324.409672,
+    "executionResult": "SUCCESS",
+    "system": {
+      "type": "BACK"
+    }
+  }, {
+    "sequence": 63,
+    "sourceScreenId": "27",
+    "destinationScreenId": "28",
+    "startTimeSeconds": 326.327672,
+    "endTimeSeconds": 328.147672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.3",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 64,
+    "sourceScreenId": "28",
+    "destinationScreenId": "27",
+    "startTimeSeconds": 329.704672,
+    "endTimeSeconds": 331.566672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.1",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 65,
+    "sourceScreenId": "27",
+    "destinationScreenId": "29",
+    "startTimeSeconds": 333.418672,
+    "endTimeSeconds": 335.553672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.11.2",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 66,
+    "sourceScreenId": "29",
+    "destinationScreenId": "30",
+    "startTimeSeconds": 337.909672,
+    "endTimeSeconds": 341.308672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "SWIPE",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.11",
+      "targetDetails": {
+        "className": "android.widget.HorizontalScrollView",
+        "androidClassName": "android.widget.HorizontalScrollView"
+      }
+    }
+  }, {
+    "sequence": 67,
+    "sourceScreenId": "30",
+    "destinationScreenId": "30",
+    "startTimeSeconds": 343.585672,
+    "endTimeSeconds": 347.112672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "SWIPE",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.9",
+      "targetDetails": {
+        "className": "android.widget.HorizontalScrollView",
+        "androidClassName": "android.widget.HorizontalScrollView"
+      }
+    }
+  }, {
+    "sequence": 68,
+    "sourceScreenId": "30",
+    "destinationScreenId": "31",
+    "startTimeSeconds": 349.039672,
+    "endTimeSeconds": 351.174672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.1",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 69,
+    "sourceScreenId": "31",
+    "destinationScreenId": "31",
+    "startTimeSeconds": 356.654672,
+    "endTimeSeconds": 360.555672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.3",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 70,
+    "sourceScreenId": "31",
+    "destinationScreenId": "31",
+    "startTimeSeconds": 368.734672,
+    "endTimeSeconds": 372.777672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.6",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 71,
+    "sourceScreenId": "31",
+    "destinationScreenId": "32",
+    "startTimeSeconds": 380.626672,
+    "endTimeSeconds": 384.949672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.9.5",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 72,
+    "sourceScreenId": "32",
+    "destinationScreenId": "33",
+    "startTimeSeconds": 387.241672,
+    "endTimeSeconds": 389.612672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.23",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 73,
+    "sourceScreenId": "33",
+    "destinationScreenId": "33",
+    "startTimeSeconds": 390.320672,
+    "endTimeSeconds": 392.181672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 74,
+    "sourceScreenId": "33",
+    "destinationScreenId": "32",
+    "startTimeSeconds": 392.931672,
+    "endTimeSeconds": 395.537672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.2.0.0.0.0.0.0.1",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 75,
+    "sourceScreenId": "32",
+    "destinationScreenId": "32",
+    "startTimeSeconds": 402.700672,
+    "endTimeSeconds": 407.656672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.9.5",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 76,
+    "sourceScreenId": "32",
+    "destinationScreenId": "19",
+    "startTimeSeconds": 416.541672,
+    "endTimeSeconds": 419.856672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.2.0",
+      "targetDetails": {
+        "className": "android.widget.TextView",
+        "androidClassName": "android.widget.TextView",
+        "textLabel": "点我发弹幕"
+      }
+    }
+  }, {
+    "sequence": 77,
+    "sourceScreenId": "19",
+    "destinationScreenId": "31",
+    "startTimeSeconds": 422.992672,
+    "endTimeSeconds": 425.854672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.2",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 78,
+    "sourceScreenId": "31",
+    "destinationScreenId": "34",
+    "startTimeSeconds": 433.241672,
+    "endTimeSeconds": 437.307672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.19",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 79,
+    "sourceScreenId": "34",
+    "destinationScreenId": "10",
+    "startTimeSeconds": 438.587672,
+    "endTimeSeconds": 440.452672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.2.0.0.0.0.1.2",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 80,
+    "sourceScreenId": "10",
+    "destinationScreenId": "10",
+    "startTimeSeconds": 440.900672,
+    "endTimeSeconds": 442.749672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.11.0",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 81,
+    "sourceScreenId": "10",
+    "destinationScreenId": "35",
+    "startTimeSeconds": 443.169672,
+    "endTimeSeconds": 445.053672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.11.4",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 82,
+    "sourceScreenId": "35",
+    "destinationScreenId": "36",
+    "startTimeSeconds": 445.565672,
+    "endTimeSeconds": 447.443672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.11.5",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 83,
+    "sourceScreenId": "36",
+    "destinationScreenId": "10",
+    "startTimeSeconds": 447.879672,
+    "endTimeSeconds": 449.727672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.11.5",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 84,
+    "sourceScreenId": "10",
+    "destinationScreenId": "35",
+    "startTimeSeconds": 450.170672,
+    "endTimeSeconds": 451.989672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.11.3",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 85,
+    "sourceScreenId": "35",
+    "destinationScreenId": "19",
+    "startTimeSeconds": 452.421672,
+    "endTimeSeconds": 453.913672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.2.0",
+      "targetDetails": {
+        "className": "android.widget.TextView",
+        "androidClassName": "android.widget.TextView",
+        "textLabel": "点我发弹幕"
+      }
+    }
+  }, {
+    "sequence": 86,
+    "sourceScreenId": "19",
+    "destinationScreenId": "35",
+    "startTimeSeconds": 454.827672,
+    "endTimeSeconds": 457.114672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.2",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 87,
+    "sourceScreenId": "35",
+    "destinationScreenId": "10",
+    "startTimeSeconds": 457.574672,
+    "endTimeSeconds": 459.486672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.11.2",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 88,
+    "sourceScreenId": "10",
+    "destinationScreenId": "37",
+    "startTimeSeconds": 459.893672,
+    "endTimeSeconds": 461.748672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.1",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 89,
+    "sourceScreenId": "37",
+    "destinationScreenId": "38",
+    "startTimeSeconds": 462.077672,
+    "endTimeSeconds": 463.870672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.0.0.1",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 90,
+    "sourceScreenId": "38",
+    "destinationScreenId": "39",
+    "startTimeSeconds": 464.191672,
+    "endTimeSeconds": 466.038672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.2.2",
+      "targetDetails": {
+        "className": "android.widget.ImageView",
+        "androidClassName": "android.widget.ImageView",
+        "contentDescription": "弹幕开关"
+      }
+    }
+  }, {
+    "sequence": 91,
+    "sourceScreenId": "39",
+    "destinationScreenId": "24",
+    "startTimeSeconds": 467.791672,
+    "endTimeSeconds": 471.807672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "SWIPE",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 92,
+    "sourceScreenId": "24",
+    "destinationScreenId": "24",
+    "startTimeSeconds": 473.569672,
+    "endTimeSeconds": 475.763672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.0.1.2",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 93,
+    "sourceScreenId": "24",
+    "destinationScreenId": "19",
+    "startTimeSeconds": 477.662672,
+    "endTimeSeconds": 479.783672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.2.0",
+      "targetDetails": {
+        "className": "android.widget.TextView",
+        "androidClassName": "android.widget.TextView",
+        "textLabel": "点我发弹幕"
+      }
+    }
+  }, {
+    "sequence": 94,
+    "sourceScreenId": "19",
+    "destinationScreenId": "24",
+    "startTimeSeconds": 481.745672,
+    "endTimeSeconds": 484.571672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.2",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 95,
+    "sourceScreenId": "24",
+    "destinationScreenId": "24",
+    "startTimeSeconds": 486.399672,
+    "endTimeSeconds": 488.576672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.0.0.7",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 96,
+    "sourceScreenId": "24",
+    "destinationScreenId": "24",
+    "startTimeSeconds": 490.195672,
+    "endTimeSeconds": 493.671672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.0.0.0",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 97,
+    "sourceScreenId": "24",
+    "destinationScreenId": "37",
+    "startTimeSeconds": 495.116672,
+    "endTimeSeconds": 497.233672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.2.2",
+      "targetDetails": {
+        "className": "android.widget.ImageView",
+        "androidClassName": "android.widget.ImageView",
+        "contentDescription": "弹幕开关"
+      }
+    }
+  }, {
+    "sequence": 98,
+    "sourceScreenId": "37",
+    "destinationScreenId": "24",
+    "startTimeSeconds": 497.544672,
+    "endTimeSeconds": 499.476672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.2.2",
+      "targetDetails": {
+        "className": "android.widget.ImageView",
+        "androidClassName": "android.widget.ImageView",
+        "contentDescription": "弹幕开关"
+      }
+    }
+  }, {
+    "sequence": 99,
+    "sourceScreenId": "24",
+    "destinationScreenId": "23",
+    "startTimeSeconds": 501.242672,
+    "endTimeSeconds": 504.539672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TYPE_TEXT",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.1.0.0",
+      "targetDetails": {
+        "className": "android.widget.EditText",
+        "androidClassName": "android.widget.EditText"
+      }
+    }
+  }, {
+    "sequence": 100,
+    "sourceScreenId": "23",
+    "destinationScreenId": "23",
+    "startTimeSeconds": 504.873672,
+    "endTimeSeconds": 507.243672,
+    "executionResult": "SUCCESS",
+    "system": {
+      "type": "BACK"
+    }
+  }, {
+    "sequence": 101,
+    "sourceScreenId": "23",
+    "destinationScreenId": "23",
+    "startTimeSeconds": 507.579672,
+    "endTimeSeconds": 509.960672,
+    "executionResult": "SUCCESS",
+    "system": {
+      "type": "HOME"
+    }
+  }, {
+    "sequence": 102,
+    "sourceScreenId": "23",
+    "destinationScreenId": "24",
+    "startTimeSeconds": 510.312672,
+    "endTimeSeconds": 513.711672,
+    "executionResult": "SUCCESS",
+    "launch": {
+    }
+  }, {
+    "sequence": 103,
+    "sourceScreenId": "24",
+    "destinationScreenId": "24",
+    "startTimeSeconds": 515.653672,
+    "endTimeSeconds": 519.882672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "SWIPE",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 104,
+    "sourceScreenId": "24",
+    "destinationScreenId": "24",
+    "startTimeSeconds": 521.726672,
+    "endTimeSeconds": 524.010672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.1",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 105,
+    "sourceScreenId": "24",
+    "destinationScreenId": "40",
+    "startTimeSeconds": 525.791672,
+    "endTimeSeconds": 527.940672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.0.0.1",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 106,
+    "sourceScreenId": "40",
+    "destinationScreenId": "24",
+    "startTimeSeconds": 530.834672,
+    "endTimeSeconds": 531.858672,
+    "executionResult": "FAILED",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.0.0.2.1.0.0.3",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 107,
+    "sourceScreenId": "24",
+    "destinationScreenId": "37",
+    "startTimeSeconds": 533.680672,
+    "endTimeSeconds": 535.736672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.2.2",
+      "targetDetails": {
+        "className": "android.widget.ImageView",
+        "androidClassName": "android.widget.ImageView",
+        "contentDescription": "弹幕开关"
+      }
+    }
+  }, {
+    "sequence": 108,
+    "sourceScreenId": "37",
+    "destinationScreenId": "37",
+    "startTimeSeconds": 536.034672,
+    "endTimeSeconds": 537.829672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.0",
+      "targetDetails": {
+        "className": "android.widget.TextView",
+        "androidClassName": "android.widget.TextView",
+        "textLabel": "详情"
+      }
+    }
+  }, {
+    "sequence": 109,
+    "sourceScreenId": "37",
+    "destinationScreenId": "37",
+    "startTimeSeconds": 538.206672,
+    "endTimeSeconds": 540.072672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.0.1.2",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 110,
+    "sourceScreenId": "37",
+    "destinationScreenId": "37",
+    "startTimeSeconds": 540.433672,
+    "endTimeSeconds": 542.259672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.0.0.7",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 111,
+    "sourceScreenId": "37",
+    "destinationScreenId": "19",
+    "startTimeSeconds": 542.627672,
+    "endTimeSeconds": 544.061672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.2.0",
+      "targetDetails": {
+        "className": "android.widget.TextView",
+        "androidClassName": "android.widget.TextView",
+        "textLabel": "点我发弹幕"
+      }
+    }
+  }, {
+    "sequence": 112,
+    "sourceScreenId": "19",
+    "destinationScreenId": "35",
+    "startTimeSeconds": 545.033672,
+    "endTimeSeconds": 547.518672,
+    "executionResult": "SUCCESS",
+    "system": {
+      "type": "BACK"
+    }
+  }, {
+    "sequence": 113,
+    "sourceScreenId": "35",
+    "destinationScreenId": "41",
+    "startTimeSeconds": 547.946672,
+    "endTimeSeconds": 549.814672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.2",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 114,
+    "sourceScreenId": "41",
+    "destinationScreenId": "42",
+    "startTimeSeconds": 550.2726720000001,
+    "endTimeSeconds": 552.195672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.12.2",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 115,
+    "sourceScreenId": "42",
+    "destinationScreenId": "34",
+    "startTimeSeconds": 552.603672,
+    "endTimeSeconds": 554.048672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.17",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 116,
+    "sourceScreenId": "34",
+    "destinationScreenId": "43",
+    "startTimeSeconds": 555.227672,
+    "endTimeSeconds": 558.856672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "SWIPE",
+      "childSequence": "0.0.0.0.0.2.0.0.0.1.3.0",
+      "targetDetails": {
+        "className": "android.widget.ScrollView",
+        "androidClassName": "android.widget.ScrollView"
+      }
+    }
+  }, {
+    "sequence": 117,
+    "sourceScreenId": "43",
+    "destinationScreenId": "27",
+    "startTimeSeconds": 559.416672,
+    "endTimeSeconds": 563.095672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "SWIPE",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0",
+      "targetDetails": {
+        "className": "android.widget.ScrollView",
+        "androidClassName": "android.widget.ScrollView"
+      }
+    }
+  }, {
+    "sequence": 118,
+    "sourceScreenId": "27",
+    "destinationScreenId": "27",
+    "startTimeSeconds": 564.296672,
+    "endTimeSeconds": 566.464672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.11.5",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 119,
+    "sourceScreenId": "27",
+    "destinationScreenId": "10",
+    "startTimeSeconds": 568.074672,
+    "endTimeSeconds": 570.109672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.11.4",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 120,
+    "sourceScreenId": "10",
+    "destinationScreenId": "36",
+    "startTimeSeconds": 570.576672,
+    "endTimeSeconds": 572.506672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.4",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 121,
+    "sourceScreenId": "36",
+    "destinationScreenId": "10",
+    "startTimeSeconds": 573.926672,
+    "endTimeSeconds": 576.262672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.11.1",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 122,
+    "sourceScreenId": "10",
+    "destinationScreenId": "10",
+    "startTimeSeconds": 577.460672,
+    "endTimeSeconds": 579.408672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.8",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 123,
+    "sourceScreenId": "10",
+    "destinationScreenId": "44",
+    "startTimeSeconds": 579.816672,
+    "endTimeSeconds": 581.725672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.11.5",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 124,
+    "sourceScreenId": "44",
+    "destinationScreenId": "44",
+    "startTimeSeconds": 582.193672,
+    "endTimeSeconds": 584.165672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.11.0",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 125,
+    "sourceScreenId": "44",
+    "destinationScreenId": "27",
+    "startTimeSeconds": 584.573672,
+    "endTimeSeconds": 587.009672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.0",
+      "targetDetails": {
+        "className": "android.widget.TextView",
+        "androidClassName": "android.widget.TextView",
+        "textLabel": "详情"
+      }
+    }
+  }, {
+    "sequence": 126,
+    "sourceScreenId": "27",
+    "destinationScreenId": "34",
+    "startTimeSeconds": 589.103672,
+    "endTimeSeconds": 591.340672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.15",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 127,
+    "sourceScreenId": "34",
+    "destinationScreenId": "45",
+    "startTimeSeconds": 592.662672,
+    "endTimeSeconds": 594.566672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.2.0.0.0.1.1",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 128,
+    "sourceScreenId": "45",
+    "destinationScreenId": "46",
+    "startTimeSeconds": 594.8976720000001,
+    "endTimeSeconds": 596.879672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.2.2",
+      "targetDetails": {
+        "className": "android.widget.ImageView",
+        "androidClassName": "android.widget.ImageView",
+        "contentDescription": "弹幕开关"
+      }
+    }
+  }, {
+    "sequence": 129,
+    "sourceScreenId": "46",
+    "destinationScreenId": "47",
+    "startTimeSeconds": 600.546672,
+    "endTimeSeconds": 602.895672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.0.0.1",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 130,
+    "sourceScreenId": "47",
+    "destinationScreenId": "18",
+    "startTimeSeconds": 607.065672,
+    "endTimeSeconds": 608.494672,
+    "executionResult": "FAILED",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.0.0.2.0.1.0.0",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 131,
+    "sourceScreenId": "18",
+    "destinationScreenId": "18",
+    "startTimeSeconds": 611.036672,
+    "endTimeSeconds": 614.609672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.0.0.0",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 132,
+    "sourceScreenId": "18",
+    "destinationScreenId": "21",
+    "startTimeSeconds": 617.394672,
+    "endTimeSeconds": 619.671672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.2.2",
+      "targetDetails": {
+        "className": "android.widget.ImageView",
+        "androidClassName": "android.widget.ImageView",
+        "contentDescription": "弹幕开关"
+      }
+    }
+  }, {
+    "sequence": 133,
+    "sourceScreenId": "21",
+    "destinationScreenId": "48",
+    "startTimeSeconds": 620.655672,
+    "endTimeSeconds": 622.648672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.0",
+      "targetDetails": {
+        "className": "android.widget.TextView",
+        "androidClassName": "android.widget.TextView",
+        "textLabel": "详情"
+      }
+    }
+  }, {
+    "sequence": 134,
+    "sourceScreenId": "48",
+    "destinationScreenId": "49",
+    "startTimeSeconds": 623.943672,
+    "endTimeSeconds": 626.153672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.2.2",
+      "targetDetails": {
+        "className": "android.widget.ImageView",
+        "androidClassName": "android.widget.ImageView",
+        "contentDescription": "弹幕开关"
+      }
+    }
+  }, {
+    "sequence": 135,
+    "sourceScreenId": "49",
+    "destinationScreenId": "49",
+    "startTimeSeconds": 633.019672,
+    "endTimeSeconds": 637.195672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.12.2",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 136,
+    "sourceScreenId": "49",
+    "destinationScreenId": "8",
+    "startTimeSeconds": 644.082672,
+    "endTimeSeconds": 647.8976720000001,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.15",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 137,
+    "sourceScreenId": "8",
+    "destinationScreenId": "50",
+    "startTimeSeconds": 648.903672,
+    "endTimeSeconds": 650.941672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.7",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 138,
+    "sourceScreenId": "50",
+    "destinationScreenId": "45",
+    "startTimeSeconds": 651.354672,
+    "endTimeSeconds": 653.331672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.1",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 139,
+    "sourceScreenId": "45",
+    "destinationScreenId": "19",
+    "startTimeSeconds": 653.637672,
+    "endTimeSeconds": 655.387672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.2.0",
+      "targetDetails": {
+        "className": "android.widget.TextView",
+        "androidClassName": "android.widget.TextView",
+        "textLabel": "点我发弹幕"
+      }
+    }
+  }, {
+    "sequence": 140,
+    "sourceScreenId": "19",
+    "destinationScreenId": "21",
+    "startTimeSeconds": 657.477672,
+    "endTimeSeconds": 660.168672,
+    "executionResult": "SUCCESS",
+    "system": {
+      "type": "BACK"
+    }
+  }, {
+    "sequence": 141,
+    "sourceScreenId": "21",
+    "destinationScreenId": "23",
+    "startTimeSeconds": 661.247672,
+    "endTimeSeconds": 664.594672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TYPE_TEXT",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.1.0.0",
+      "targetDetails": {
+        "className": "android.widget.EditText",
+        "androidClassName": "android.widget.EditText"
+      }
+    }
+  }, {
+    "sequence": 142,
+    "sourceScreenId": "23",
+    "destinationScreenId": "23",
+    "startTimeSeconds": 664.970672,
+    "endTimeSeconds": 667.479672,
+    "executionResult": "SUCCESS",
+    "system": {
+      "type": "BACK"
+    }
+  }, {
+    "sequence": 143,
+    "sourceScreenId": "23",
+    "destinationScreenId": "23",
+    "startTimeSeconds": 667.844672,
+    "endTimeSeconds": 670.268672,
+    "executionResult": "SUCCESS",
+    "system": {
+      "type": "HOME"
+    }
+  }, {
+    "sequence": 144,
+    "sourceScreenId": "23",
+    "destinationScreenId": "37",
+    "startTimeSeconds": 670.625672,
+    "endTimeSeconds": 673.777672,
+    "executionResult": "SUCCESS",
+    "launch": {
+    }
+  }, {
+    "sequence": 145,
+    "sourceScreenId": "37",
+    "destinationScreenId": "51",
+    "startTimeSeconds": 674.282672,
+    "endTimeSeconds": 677.205672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TYPE_TEXT",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.1.0.0",
+      "targetDetails": {
+        "className": "android.widget.EditText",
+        "androidClassName": "android.widget.EditText"
+      }
+    }
+  }, {
+    "sequence": 146,
+    "sourceScreenId": "51",
+    "destinationScreenId": "23",
+    "startTimeSeconds": 677.370672,
+    "endTimeSeconds": 678.727672,
+    "executionResult": "SUCCESS",
+    "system": {
+      "type": "BACK"
+    }
+  }, {
+    "sequence": 147,
+    "sourceScreenId": "23",
+    "destinationScreenId": "23",
+    "startTimeSeconds": 679.108672,
+    "endTimeSeconds": 680.993672,
+    "executionResult": "SUCCESS",
+    "system": {
+      "type": "HOME"
+    }
+  }, {
+    "sequence": 148,
+    "sourceScreenId": "23",
+    "destinationScreenId": "37",
+    "startTimeSeconds": 681.380672,
+    "endTimeSeconds": 685.103672,
+    "executionResult": "SUCCESS",
+    "launch": {
+    }
+  }, {
+    "sequence": 149,
+    "sourceScreenId": "37",
+    "destinationScreenId": "37",
+    "startTimeSeconds": 685.661672,
+    "endTimeSeconds": 689.443672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "SWIPE",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 150,
+    "sourceScreenId": "37",
+    "destinationScreenId": "37",
+    "startTimeSeconds": 689.938672,
+    "endTimeSeconds": 692.754672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.0.0.0",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 151,
+    "sourceScreenId": "37",
+    "destinationScreenId": "37",
+    "startTimeSeconds": 693.273672,
+    "endTimeSeconds": 695.399672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.1",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 152,
+    "sourceScreenId": "37",
+    "destinationScreenId": "37",
+    "startTimeSeconds": 695.876672,
+    "endTimeSeconds": 697.922672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.0.0.7",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 153,
+    "sourceScreenId": "37",
+    "destinationScreenId": "52",
+    "startTimeSeconds": 698.401672,
+    "endTimeSeconds": 700.428672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.0",
+      "targetDetails": {
+        "className": "android.widget.TextView",
+        "androidClassName": "android.widget.TextView",
+        "textLabel": "详情"
+      }
+    }
+  }, {
+    "sequence": 154,
+    "sourceScreenId": "52",
+    "destinationScreenId": "53",
+    "startTimeSeconds": 700.934672,
+    "endTimeSeconds": 703.085672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.0.0.1",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 155,
+    "sourceScreenId": "53",
+    "destinationScreenId": "54",
+    "startTimeSeconds": 705.656672,
+    "endTimeSeconds": 708.204672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.12.2",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 156,
+    "sourceScreenId": "54",
+    "destinationScreenId": "54",
+    "startTimeSeconds": 710.300672,
+    "endTimeSeconds": 712.549672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.1",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 157,
+    "sourceScreenId": "54",
+    "destinationScreenId": "54",
+    "startTimeSeconds": 713.894672,
+    "endTimeSeconds": 715.976672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.2",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 158,
+    "sourceScreenId": "54",
+    "destinationScreenId": "54",
+    "startTimeSeconds": 717.266672,
+    "endTimeSeconds": 719.346672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.3",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 159,
+    "sourceScreenId": "54",
+    "destinationScreenId": "54",
+    "startTimeSeconds": 720.168672,
+    "endTimeSeconds": 722.373672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.8",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 160,
+    "sourceScreenId": "54",
+    "destinationScreenId": "54",
+    "startTimeSeconds": 723.676672,
+    "endTimeSeconds": 725.720672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.10",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 161,
+    "sourceScreenId": "54",
+    "destinationScreenId": "54",
+    "startTimeSeconds": 726.653672,
+    "endTimeSeconds": 728.727672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.18",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 162,
+    "sourceScreenId": "54",
+    "destinationScreenId": "55",
+    "startTimeSeconds": 729.761672,
+    "endTimeSeconds": 731.896672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.0.0.1",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 163,
+    "sourceScreenId": "55",
+    "destinationScreenId": "21",
+    "startTimeSeconds": 733.315672,
+    "endTimeSeconds": 734.431672,
+    "executionResult": "FAILED",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.0.0.2.0.1.0.5",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 164,
+    "sourceScreenId": "21",
+    "destinationScreenId": "21",
+    "startTimeSeconds": 735.513672,
+    "endTimeSeconds": 737.456672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.1",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 165,
+    "sourceScreenId": "21",
+    "destinationScreenId": "21",
+    "startTimeSeconds": 738.499672,
+    "endTimeSeconds": 741.919672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "SWIPE",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 166,
+    "sourceScreenId": "21",
+    "destinationScreenId": "19",
+    "startTimeSeconds": 742.751672,
+    "endTimeSeconds": 744.687672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.2.0",
+      "targetDetails": {
+        "className": "android.widget.TextView",
+        "androidClassName": "android.widget.TextView",
+        "textLabel": "点我发弹幕"
+      }
+    }
+  }, {
+    "sequence": 167,
+    "sourceScreenId": "19",
+    "destinationScreenId": "21",
+    "startTimeSeconds": 745.607672,
+    "endTimeSeconds": 748.099672,
+    "executionResult": "SUCCESS",
+    "system": {
+      "type": "BACK"
+    }
+  }, {
+    "sequence": 168,
+    "sourceScreenId": "21",
+    "destinationScreenId": "56",
+    "startTimeSeconds": 748.928672,
+    "endTimeSeconds": 750.958672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.0.0.1",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 169,
+    "sourceScreenId": "56",
+    "destinationScreenId": "54",
+    "startTimeSeconds": 752.052672,
+    "endTimeSeconds": 754.255672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.0",
+      "targetDetails": {
+        "className": "android.widget.TextView",
+        "androidClassName": "android.widget.TextView",
+        "textLabel": "详情"
+      }
+    }
+  }, {
+    "sequence": 170,
+    "sourceScreenId": "54",
+    "destinationScreenId": "49",
+    "startTimeSeconds": 755.387672,
+    "endTimeSeconds": 757.632672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.2.2",
+      "targetDetails": {
+        "className": "android.widget.ImageView",
+        "androidClassName": "android.widget.ImageView",
+        "contentDescription": "弹幕开关"
+      }
+    }
+  }, {
+    "sequence": 171,
+    "sourceScreenId": "49",
+    "destinationScreenId": "49",
+    "startTimeSeconds": 762.236672,
+    "endTimeSeconds": 766.286672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.8",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 172,
+    "sourceScreenId": "49",
+    "destinationScreenId": "57",
+    "startTimeSeconds": 772.660672,
+    "endTimeSeconds": 776.711672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.4",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 173,
+    "sourceScreenId": "57",
+    "destinationScreenId": "58",
+    "startTimeSeconds": 784.379672,
+    "endTimeSeconds": 788.132672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.15",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 174,
+    "sourceScreenId": "58",
+    "destinationScreenId": "50",
+    "startTimeSeconds": 789.240672,
+    "endTimeSeconds": 791.384672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.2.0.0.0.1.3.0.5",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 175,
+    "sourceScreenId": "50",
+    "destinationScreenId": "8",
+    "startTimeSeconds": 791.807672,
+    "endTimeSeconds": 793.379672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.15",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 176,
+    "sourceScreenId": "8",
+    "destinationScreenId": "34",
+    "startTimeSeconds": 794.599672,
+    "endTimeSeconds": 796.264672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.21",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 177,
+    "sourceScreenId": "34",
+    "destinationScreenId": "19",
+    "startTimeSeconds": 797.588672,
+    "endTimeSeconds": 799.225672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.2.0.0.0.1.2.0",
+      "targetDetails": {
+        "className": "android.widget.TextView",
+        "androidClassName": "android.widget.TextView",
+        "textLabel": "点我发弹幕"
+      }
+    }
+  }, {
+    "sequence": 178,
+    "sourceScreenId": "19",
+    "destinationScreenId": "35",
+    "startTimeSeconds": 800.230672,
+    "endTimeSeconds": 802.858672,
+    "executionResult": "SUCCESS",
+    "system": {
+      "type": "BACK"
+    }
+  }, {
+    "sequence": 179,
+    "sourceScreenId": "35",
+    "destinationScreenId": "59",
+    "startTimeSeconds": 803.348672,
+    "endTimeSeconds": 805.523672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.0.0.1",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 180,
+    "sourceScreenId": "59",
+    "destinationScreenId": "35",
+    "startTimeSeconds": 806.138672,
+    "endTimeSeconds": 808.202672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.10",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 181,
+    "sourceScreenId": "35",
+    "destinationScreenId": "60",
+    "startTimeSeconds": 808.810672,
+    "endTimeSeconds": 810.427672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.21",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 182,
+    "sourceScreenId": "60",
+    "destinationScreenId": "10",
+    "startTimeSeconds": 811.419672,
+    "endTimeSeconds": 813.603672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.2.0.0.0.1.3.0.13",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 183,
+    "sourceScreenId": "10",
+    "destinationScreenId": "28",
+    "startTimeSeconds": 814.152672,
+    "endTimeSeconds": 816.001672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.3",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 184,
+    "sourceScreenId": "28",
+    "destinationScreenId": "35",
+    "startTimeSeconds": 816.980672,
+    "endTimeSeconds": 819.000672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.0.0.0.2",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 185,
+    "sourceScreenId": "35",
+    "destinationScreenId": "61",
+    "startTimeSeconds": 819.533672,
+    "endTimeSeconds": 821.537672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.4",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 186,
+    "sourceScreenId": "61",
+    "destinationScreenId": "35",
+    "startTimeSeconds": 822.080672,
+    "endTimeSeconds": 824.188672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.11.6",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 187,
+    "sourceScreenId": "35",
+    "destinationScreenId": "10",
+    "startTimeSeconds": 824.693672,
+    "endTimeSeconds": 826.885672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.11.4",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 188,
+    "sourceScreenId": "10",
+    "destinationScreenId": "35",
+    "startTimeSeconds": 827.436672,
+    "endTimeSeconds": 829.562672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.5",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 189,
+    "sourceScreenId": "35",
+    "destinationScreenId": "35",
+    "startTimeSeconds": 830.071672,
+    "endTimeSeconds": 832.121672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.10",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 190,
+    "sourceScreenId": "35",
+    "destinationScreenId": "10",
+    "startTimeSeconds": 832.628672,
+    "endTimeSeconds": 834.765672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.11.1",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 191,
+    "sourceScreenId": "10",
+    "destinationScreenId": "10",
+    "startTimeSeconds": 835.234672,
+    "endTimeSeconds": 837.531672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.11.2",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 192,
+    "sourceScreenId": "10",
+    "destinationScreenId": "35",
+    "startTimeSeconds": 838.040672,
+    "endTimeSeconds": 840.199672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.0",
+      "targetDetails": {
+        "className": "android.widget.TextView",
+        "androidClassName": "android.widget.TextView",
+        "textLabel": "详情"
+      }
+    }
+  }, {
+    "sequence": 193,
+    "sourceScreenId": "35",
+    "destinationScreenId": "62",
+    "startTimeSeconds": 840.735672,
+    "endTimeSeconds": 844.866672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "SWIPE",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0",
+      "targetDetails": {
+        "className": "android.widget.ScrollView",
+        "androidClassName": "android.widget.ScrollView"
+      }
+    }
+  }, {
+    "sequence": 194,
+    "sourceScreenId": "62",
+    "destinationScreenId": "34",
+    "startTimeSeconds": 845.913672,
+    "endTimeSeconds": 847.530672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.0",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 195,
+    "sourceScreenId": "34",
+    "destinationScreenId": "50",
+    "startTimeSeconds": 848.815672,
+    "endTimeSeconds": 851.054672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.2.0.0.0.1.3.0.10.2",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 196,
+    "sourceScreenId": "50",
+    "destinationScreenId": "34",
+    "startTimeSeconds": 851.661672,
+    "endTimeSeconds": 854.092672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.18",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 197,
+    "sourceScreenId": "34",
+    "destinationScreenId": "44",
+    "startTimeSeconds": 855.257672,
+    "endTimeSeconds": 857.390672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.2.0.0.0.1.3.0.4",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 198,
+    "sourceScreenId": "44",
+    "destinationScreenId": "10",
+    "startTimeSeconds": 857.903672,
+    "endTimeSeconds": 860.085672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.11.6",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 199,
+    "sourceScreenId": "10",
+    "destinationScreenId": "8",
+    "startTimeSeconds": 860.723672,
+    "endTimeSeconds": 862.622672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.15",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 200,
+    "sourceScreenId": "8",
+    "destinationScreenId": "63",
+    "startTimeSeconds": 864.019672,
+    "endTimeSeconds": 866.418672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.2.2",
+      "targetDetails": {
+        "className": "android.widget.ImageView",
+        "androidClassName": "android.widget.ImageView",
+        "contentDescription": "弹幕开关"
+      }
+    }
+  }, {
+    "sequence": 201,
+    "sourceScreenId": "63",
+    "destinationScreenId": "64",
+    "startTimeSeconds": 876.459672,
+    "endTimeSeconds": 881.262672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.10",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 202,
+    "sourceScreenId": "64",
+    "destinationScreenId": "65",
+    "startTimeSeconds": 889.944672,
+    "endTimeSeconds": 894.005672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.15",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 203,
+    "sourceScreenId": "65",
+    "destinationScreenId": "66",
+    "startTimeSeconds": 896.424672,
+    "endTimeSeconds": 898.639672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.2.0.0.0.1.3.0.3",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }, {
+    "sequence": 204,
+    "sourceScreenId": "66",
+    "destinationScreenId": "66",
+    "startTimeSeconds": 899.320672,
+    "endTimeSeconds": 901.481672,
+    "executionResult": "SUCCESS",
+    "target": {
+      "type": "TAP",
+      "childSequence": "0.0.0.0.0.1.0.0.0.1.3.0.18",
+      "targetDetails": {
+        "className": "android.view.View",
+        "androidClassName": "android.view.View"
+      }
+    }
+  }]
+}
